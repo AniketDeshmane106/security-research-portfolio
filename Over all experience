@@ -1,0 +1,141 @@
+Aniket Deshmane | Security Research Portfolio
+
+Offensive Security Engineer | Penetration Tester | Application Security Specialist | Vulnerability Researcher
+
+Welcome to my security research portfolio.
+
+I am an offensive security professional with 8+ years of cybersecurity experience and 4+ years of professional VAPT consulting experience.
+
+I specialize in vulnerability discovery, security assessments, source code analysis, responsible vulnerability disclosure, red teaming, and AI/LLM security.
+
+I have delivered 400+ security engagements across enterprise environments and have been recognized by several global organizations for responsible vulnerability disclosure.
+
+Professional Highlights
+
+* 8+ years of overall cybersecurity experience.
+* 400+ security engagements delivered.
+* 3 publicly registered CVEs.
+* 100+ critical security vulnerabilities identified and documented.
+* Bug bounty acknowledgments from Google, Microsoft, Epic Games, Opera, Bitdefender, and other organizations.
+* Experience reviewing 500K+ lines of source code.
+* Professional experience across web, API, mobile, thick-client, network, cloud, and AI/LLM security assessments.
+
+CVE Disclosures
+
+My vulnerability research includes the following publicly registered CVEs:
+
+CVE ID	Reference
+CVE-2021-42790	MITRE CVE
+CVE-2021-42788	MITRE CVE
+CVE-2021-42789	MITRE CVE
+
+Areas of Expertise
+
+Web Application Security
+
+* SQL Injection
+* Cross-Site Scripting
+* Server-Side Request Forgery
+* XML External Entity Injection
+* Insecure Direct Object References
+* Broken Access Control
+* Authentication and Authorization vulnerabilities
+* Business Logic vulnerabilities
+* Insecure Deserialization
+
+API Security
+
+* REST and GraphQL security assessments
+* Broken Object Level Authorization
+* Authentication bypass
+* Mass Assignment
+* Sensitive Information Exposure
+* API business logic vulnerabilities
+
+Mobile Application Security
+
+* Android and iOS penetration testing
+* SSL Pinning Bypass
+* Insecure Data Storage
+* Deep Link Hijacking
+* Application Reverse Engineering
+
+Red Teaming & Infrastructure Security
+
+* External and Internal Network Penetration Testing
+* Active Directory Security
+* Attack Surface Analysis
+* Lateral Movement Assessment
+* MITRE ATT&CK-based Red Team Assessments
+
+AI & LLM Security
+
+* Prompt Injection
+* Jailbreaking
+* System Prompt Disclosure
+* Model Extraction
+* LLM API Abuse
+* OWASP Top 10 for LLM Applications
+
+Source Code Security
+
+* Java
+* PHP
+* .NET
+* Node.js
+* Secure Code Review
+* CWE and OWASP-based vulnerability analysis
+
+Security Research & Responsible Disclosure
+
+I have conducted independent vulnerability research through platforms and programs including:
+
+* HackerOne
+* Bugcrowd
+* Google Vulnerability Reward Program
+* Intigriti
+
+My research has received acknowledgments from organizations including Google, Microsoft, Epic Games, Opera, Bitdefender, and others.
+
+I believe responsible disclosure plays an important role in improving software security and protecting users of widely deployed technologies.
+
+Tools & Technologies
+
+Application Security: Burp Suite Professional, OWASP ZAP, Postman
+
+Reconnaissance: Nmap, Nuclei, Shodan, ReconFTW
+
+Mobile Security: MobSF, Frida, JADX
+
+Exploitation & Analysis: SQLmap, Metasploit, Wireshark, BloodHound, Responder
+
+Programming: Python, Java, Bash, JavaScript
+
+Research Publications
+
+This repository will document publicly disclosable security research, including:
+
+* CVE technical analysis
+* Vulnerability root cause analysis
+* Security advisories and patch analysis
+* Application security research
+* API security testing methodologies
+* AI/LLM security research
+* Responsible disclosure case studies
+
+Only research that is publicly disclosable and authorized for publication will be included.
+
+Responsible Disclosure
+
+I support coordinated vulnerability disclosure and responsible security research.
+
+I do not publish confidential client information, private vulnerability reports, credentials, or unauthorized exploit material.
+
+Professional Profiles
+
+* LinkedIn: https://linkedin.com/in/aniket-deshmane
+* HackerOne: https://hackerone.com/aniket101
+
+⸻
+
+Security Research | Vulnerability Discovery | Responsible Disclosure | Application Security | AI/LLM Security
